@@ -5,3 +5,4 @@ allowBuilds:
 minimumReleaseAge: 10080
 minimumReleaseAgeExclude:
   - '@defillama/sdk'
+trustLockfile: true
